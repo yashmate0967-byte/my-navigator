@@ -1,0 +1,7 @@
+{
+  "name": "GeoGrowth Satellite Analyst",
+  "description": "An advanced satellite data integration platform for monitoring biochemical components, soil health, and vegetative growth factors using AI-driven spectral analysis simulation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
